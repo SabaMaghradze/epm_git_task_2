@@ -1,5 +1,5 @@
-This is line 1 in firstFile.txt
-This is line 2 in firstFile.txt
+This is line 1 in firstFile.txt MODIFIED on git_1
+This is line 2 in firstFile.txt MODIFIED on git_1
 This is line 3 in firstFile.txt
 This is line 4 in firstFile.txt
 This is line 5 in firstFile.txt
