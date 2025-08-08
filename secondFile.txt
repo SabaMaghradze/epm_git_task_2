@@ -1,18 +1,15 @@
 This is line 1 in secondFile.txt
 This is line 2 in secondFile.txt
-<<<<<<< HEAD
 This is CONFLICTED line 3 in secondFile.txt on git_1
 This is line 4 in secondFile.txt
 This is line 5 in secondFile.txt
 This is line 6 in secondFile.txt
 This is CONFLICTED line 7 in secondFile.txt on git_1
-=======
 This is UPDATED line 3 in secondFile.txt on git_2
 This is line 4 in secondFile.txt
 This is line 5 in secondFile.txt
 This is line 6 in secondFile.txt
 This is UPDATED line 7 in secondFile.txt on git_2
->>>>>>> git_2
 This is line 8 in secondFile.txt
 This is line 9 in secondFile.txt
 This is line 10 in secondFile.txt
