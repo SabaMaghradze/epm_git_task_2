@@ -1,0 +1,24 @@
+From 9a562e384c9be0f2c78c0977780733fb16ebecd2 Mon Sep 17 00:00:00 2001
+From: Saba Magradze <smagradze@cartubank.ge>
+Date: Fri, 8 Aug 2025 13:10:14 +0400
+Subject: [PATCH] modified first two lines in firstFile.txt
+
+---
+ firstFile.txt | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/firstFile.txt b/firstFile.txt
+index 01770c4..8586a62 100644
+--- a/firstFile.txt
++++ b/firstFile.txt
+@@ -1,5 +1,5 @@
+-This is line 1 in firstFile.txt
+-This is line 2 in firstFile.txt
++This is line 1 in firstFile.txt MODIFIED on git_1
++This is line 2 in firstFile.txt MODIFIED on git_1
+ This is line 3 in firstFile.txt
+ This is line 4 in firstFile.txt
+ This is line 5 in firstFile.txt
+-- 
+2.49.0.windows.1
+

@@ -1,0 +1,10 @@
+This is line 1 in firstFile.txt MODIFIED on git_1
+This is line 2 in firstFile.txt MODIFIED on git_1
+This is line 3 in firstFile.txt 
+This is line 4 in firstFile.txt modified in folder2 git_1
+This is line 5 in firstFile.txt modified in folder2 git_1
+This is line 6 in firstFile.txt
+This is line 7 in firstFile.txt 
+This is line 8 in firstFile.txt 
+This is line 9 in firstFile.txt MODIFIED v2 on git_1 - > step20 modified
+This is line 10 in firstFile.txt MODIFIED v2 on git_1 -> step 20 modified
